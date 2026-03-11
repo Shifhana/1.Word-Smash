@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simple, clean background and typography for readability */
+html,
+body {
+  @apply bg-slate-100 text-slate-900;
+}
+
+body {
+  @apply min-h-screen;
+}
+
