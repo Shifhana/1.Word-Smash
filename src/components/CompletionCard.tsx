@@ -1,5 +1,8 @@
 "use client";
 
+import { useEffect, useRef } from "react";
+import confetti from "canvas-confetti";
+
 type CompletionCardProps = {
   totalWords: number;
   correctCount: number;
@@ -7,39 +10,66 @@ type CompletionCardProps = {
   onBackHome: () => void;
 };
 
-// Small card to celebrate the end of the game and offer next steps.
+function triggerCompletionConfetti() {
+  const defaults = { origin: { y: 0.55 }, zIndex: 9999 };
+
+  confetti({ ...defaults, particleCount: 80, spread: 70, angle: 60, startVelocity: 40 });
+  confetti({ ...defaults, particleCount: 80, spread: 70, angle: 120, startVelocity: 40 });
+
+  setTimeout(() => {
+    confetti({ ...defaults, particleCount: 60, spread: 120, angle: 90, startVelocity: 30 });
+  }, 250);
+}
+
 export function CompletionCard({
   totalWords,
   correctCount,
   onPlayAgain,
   onBackHome
 }: CompletionCardProps) {
+  const hasFired = useRef(false);
+
+  useEffect(() => {
+    if (hasFired.current) return;
+    hasFired.current = true;
+    triggerCompletionConfetti();
+  }, []);
+
   return (
-    <section className="flex flex-col items-center gap-4 rounded-xl bg-white p-6 text-center shadow">
-      <h2 className="text-2xl font-bold text-slate-900">Great job!</h2>
-      <p className="text-lg text-slate-700">
+    <section className="animate-completion-enter mx-auto flex w-full max-w-[622px] flex-col items-center gap-6 rounded-2xl bg-[#fdfdfd] p-8 text-center shadow-[0px_6px_13px_0px_rgba(0,0,0,0.1)]">
+
+      {/* Trophy */}
+      <div className="animate-heading-bounce text-5xl" aria-hidden>
+        🏆
+      </div>
+
+      <h2 className="animate-heading-bounce text-[24px] font-extrabold text-[#3c3c3c]">
+        Great job Amreen! 🎉
+      </h2>
+
+      <p className="text-[16px] font-bold text-[#4b4b4b]">
         Correct answers:{" "}
-        <span className="font-semibold">
+        <span className="font-extrabold text-[#ff648b]">
           {correctCount} / {totalWords}
         </span>
       </p>
-      <div className="mt-2 flex flex-wrap justify-center gap-3">
+
+      <div className="flex flex-wrap justify-center gap-3 pt-2">
         <button
           type="button"
           onClick={onPlayAgain}
-          className="rounded-lg bg-blue-600 px-6 py-2 text-sm font-semibold text-white shadow hover:bg-blue-700"
+          className="flex h-[46px] items-center justify-center rounded-xl border border-[#ff7dd2] bg-[#ff7dd2] px-8 text-[16px] font-extrabold text-white shadow-[0px_4px_0px_0px_#ff648b] hover:bg-[#ff648b]"
         >
           Play Again
         </button>
         <button
           type="button"
           onClick={onBackHome}
-          className="rounded-lg border border-slate-300 px-6 py-2 text-sm font-semibold text-slate-800 hover:bg-slate-100"
+          className="flex h-[46px] items-center justify-center rounded-xl border-2 border-[#e9e7e8] bg-[#fffdfe] px-8 text-[16px] font-extrabold text-[#ff648b] shadow-[0px_2px_0px_0px_#e7e4e7] hover:bg-pink-50"
         >
-          Back Home
+          Home
         </button>
       </div>
     </section>
   );
 }
-

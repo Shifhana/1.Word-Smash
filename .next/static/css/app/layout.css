@@ -1,3 +1,190 @@
+/*!*******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[13].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"src\\app\\layout.tsx","import":"Nunito","arguments":[{"subsets":["latin"],"weight":["400","600","700","800"],"variable":"--font-nunito","display":"swap"}],"variableName":"nunito"} ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* cyrillic-ext */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/abfec168c8990f67-s.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/3131c862d4942660-s.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/6a9c36ea9dc9b36b-s.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/e1694c6cb47c173f-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/ee40bb094c99a29a-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/abfec168c8990f67-s.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/3131c862d4942660-s.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/6a9c36ea9dc9b36b-s.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/e1694c6cb47c173f-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/_next/static/media/ee40bb094c99a29a-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/abfec168c8990f67-s.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/3131c862d4942660-s.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/6a9c36ea9dc9b36b-s.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/e1694c6cb47c173f-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/ee40bb094c99a29a-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(/_next/static/media/abfec168c8990f67-s.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(/_next/static/media/3131c862d4942660-s.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(/_next/static/media/6a9c36ea9dc9b36b-s.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(/_next/static/media/e1694c6cb47c173f-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: '__Nunito_c046d1';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(/_next/static/media/ee40bb094c99a29a-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}@font-face {font-family: '__Nunito_Fallback_c046d1';src: local("Arial");ascent-override: 99.71%;descent-override: 34.82%;line-gap-override: 0.00%;size-adjust: 101.39%
+}.__className_c046d1 {font-family: '__Nunito_c046d1', '__Nunito_Fallback_c046d1';font-style: normal
+}.__variable_c046d1 {--font-nunito: '__Nunito_c046d1', '__Nunito_Fallback_c046d1'
+}
+
 /*!*****************************************************************************************************************************************************************************************************************************************************************!*\
   !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[12].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[12].use[3]!./src/app/globals.css ***!
   \*****************************************************************************************************************************************************************************************************************************************************************/
@@ -502,29 +689,43 @@ video {
 [hidden]:where(:not([hidden="until-found"])) {
   display: none;
 }
-.mb-1 {
-  margin-bottom: 0.25rem;
+.pointer-events-none {
+  pointer-events: none;
 }
-.mb-2 {
-  margin-bottom: 0.5rem;
+.fixed {
+  position: fixed;
 }
-.mb-3 {
-  margin-bottom: 0.75rem;
+.absolute {
+  position: absolute;
 }
-.mb-4 {
-  margin-bottom: 1rem;
+.relative {
+  position: relative;
 }
-.mb-6 {
-  margin-bottom: 1.5rem;
+.inset-x-0 {
+  left: 0px;
+  right: 0px;
 }
-.mt-1 {
-  margin-top: 0.25rem;
+.right-4 {
+  right: 1rem;
 }
-.mt-2 {
-  margin-top: 0.5rem;
+.top-0 {
+  top: 0px;
 }
-.mt-4 {
-  margin-top: 1rem;
+.top-1\/2 {
+  top: 50%;
+}
+.top-4 {
+  top: 1rem;
+}
+.z-10 {
+  z-index: 10;
+}
+.z-\[1\] {
+  z-index: 1;
+}
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
 }
 .inline-block {
   display: inline-block;
@@ -532,41 +733,76 @@ video {
 .flex {
   display: flex;
 }
-.h-12 {
-  height: 3rem;
+.size-\[46px\] {
+  width: 46px;
+  height: 46px;
 }
-.h-3 {
-  height: 0.75rem;
+.size-\[52px\] {
+  width: 52px;
+  height: 52px;
 }
-.min-h-\[2rem\] {
-  min-height: 2rem;
+.h-4 {
+  height: 1rem;
+}
+.h-\[120px\] {
+  height: 120px;
+}
+.h-\[126px\] {
+  height: 126px;
+}
+.h-\[132px\] {
+  height: 132px;
+}
+.h-\[46px\] {
+  height: 46px;
+}
+.h-full {
+  height: 100%;
+}
+.min-h-5 {
+  min-height: 1.25rem;
 }
 .min-h-screen {
   min-height: 100vh;
 }
-.w-12 {
-  width: 3rem;
+.w-\[262px\] {
+  width: 262px;
 }
-.w-28 {
-  width: 7rem;
+.w-\[280px\] {
+  width: 280px;
 }
-.w-3 {
-  width: 0.75rem;
+.w-\[302px\] {
+  width: 302px;
 }
-.w-32 {
-  width: 8rem;
+.w-auto {
+  width: auto;
 }
 .w-full {
   width: 100%;
 }
-.max-w-3xl {
-  max-width: 48rem;
+.max-w-\[513px\] {
+  max-width: 513px;
+}
+.max-w-\[622px\] {
+  max-width: 622px;
+}
+.max-w-\[704px\] {
+  max-width: 704px;
+}
+.flex-1 {
+  flex: 1 1 0%;
+}
+.shrink-0 {
+  flex-shrink: 0;
 }
 .cursor-not-allowed {
   cursor: not-allowed;
 }
 .cursor-pointer {
   cursor: pointer;
+}
+.touch-manipulation {
+  touch-action: manipulation;
 }
 .flex-col {
   flex-direction: column;
@@ -577,9 +813,6 @@ video {
 .items-center {
   align-items: center;
 }
-.justify-end {
-  justify-content: flex-end;
-}
 .justify-center {
   justify-content: center;
 }
@@ -588,6 +821,12 @@ video {
 }
 .gap-1 {
   gap: 0.25rem;
+}
+.gap-12 {
+  gap: 3rem;
+}
+.gap-14 {
+  gap: 3.5rem;
 }
 .gap-2 {
   gap: 0.5rem;
@@ -598,35 +837,40 @@ video {
 .gap-4 {
   gap: 1rem;
 }
-.space-y-2 > :not([hidden]) ~ :not([hidden]) {
-  --tw-space-y-reverse: 0;
-  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
-  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
+.gap-6 {
+  gap: 1.5rem;
 }
-.space-y-3 > :not([hidden]) ~ :not([hidden]) {
-  --tw-space-y-reverse: 0;
-  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
-  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+.gap-8 {
+  gap: 2rem;
 }
-.space-y-4 > :not([hidden]) ~ :not([hidden]) {
-  --tw-space-y-reverse: 0;
-  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
-  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+.gap-\[0\.4px\] {
+  gap: 0.4px;
+}
+.gap-\[17px\] {
+  gap: 17px;
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.rounded {
+  border-radius: 0.25rem;
 }
 .rounded-2xl {
   border-radius: 1rem;
 }
-.rounded-full {
-  border-radius: 9999px;
-}
 .rounded-lg {
   border-radius: 0.5rem;
 }
-.rounded-md {
-  border-radius: 0.375rem;
-}
 .rounded-xl {
   border-radius: 0.75rem;
+}
+.rounded-l-full {
+  border-top-left-radius: 9999px;
+  border-bottom-left-radius: 9999px;
+}
+.rounded-r-full {
+  border-top-right-radius: 9999px;
+  border-bottom-right-radius: 9999px;
 }
 .border {
   border-width: 1px;
@@ -637,59 +881,60 @@ video {
 .border-dashed {
   border-style: dashed;
 }
-.border-blue-300 {
+.border-\[\#4b4b4b\] {
   --tw-border-opacity: 1;
-  border-color: rgb(147 197 253 / var(--tw-border-opacity, 1));
+  border-color: rgb(75 75 75 / var(--tw-border-opacity, 1));
 }
-.border-slate-200 {
+.border-\[\#e9e7e8\] {
   --tw-border-opacity: 1;
-  border-color: rgb(226 232 240 / var(--tw-border-opacity, 1));
+  border-color: rgb(233 231 232 / var(--tw-border-opacity, 1));
 }
-.border-slate-300 {
+.border-\[\#ebebeb\] {
   --tw-border-opacity: 1;
-  border-color: rgb(203 213 225 / var(--tw-border-opacity, 1));
+  border-color: rgb(235 235 235 / var(--tw-border-opacity, 1));
 }
-.bg-blue-600 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1));
+.border-\[\#ff7dd2\] {
+  --tw-border-opacity: 1;
+  border-color: rgb(255 125 210 / var(--tw-border-opacity, 1));
 }
-.bg-green-600 {
+.bg-\[\#efefef\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(22 163 74 / var(--tw-bg-opacity, 1));
+  background-color: rgb(239 239 239 / var(--tw-bg-opacity, 1));
 }
-.bg-purple-600 {
+.bg-\[\#f5f5f5\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(147 51 234 / var(--tw-bg-opacity, 1));
+  background-color: rgb(245 245 245 / var(--tw-bg-opacity, 1));
 }
-.bg-red-600 {
+.bg-\[\#fdfdfd\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(220 38 38 / var(--tw-bg-opacity, 1));
+  background-color: rgb(253 253 253 / var(--tw-bg-opacity, 1));
 }
-.bg-slate-100 {
+.bg-\[\#ff648b\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 100 139 / var(--tw-bg-opacity, 1));
 }
-.bg-slate-200 {
+.bg-\[\#ff7dd2\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 125 210 / var(--tw-bg-opacity, 1));
 }
-.bg-slate-50 {
+.bg-\[\#fffdfe\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1));
-}
-.bg-slate-500 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(100 116 139 / var(--tw-bg-opacity, 1));
+  background-color: rgb(255 253 254 / var(--tw-bg-opacity, 1));
 }
 .bg-white {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
 }
-.p-3 {
-  padding: 0.75rem;
+.object-contain {
+  -o-object-fit: contain;
+     object-fit: contain;
 }
-.p-4 {
-  padding: 1rem;
+.object-cover {
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.p-1 {
+  padding: 0.25rem;
 }
 .p-6 {
   padding: 1.5rem;
@@ -697,250 +942,470 @@ video {
 .p-8 {
   padding: 2rem;
 }
-.px-2 {
-  padding-left: 0.5rem;
-  padding-right: 0.5rem;
-}
-.px-3 {
-  padding-left: 0.75rem;
-  padding-right: 0.75rem;
-}
 .px-4 {
   padding-left: 1rem;
   padding-right: 1rem;
 }
-.px-6 {
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
+.px-5 {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
 }
 .px-8 {
   padding-left: 2rem;
   padding-right: 2rem;
 }
-.py-1 {
-  padding-top: 0.25rem;
-  padding-bottom: 0.25rem;
-}
-.py-1\.5 {
-  padding-top: 0.375rem;
-  padding-bottom: 0.375rem;
-}
-.py-2 {
-  padding-top: 0.5rem;
-  padding-bottom: 0.5rem;
-}
-.py-3 {
-  padding-top: 0.75rem;
-  padding-bottom: 0.75rem;
-}
-.py-4 {
-  padding-top: 1rem;
-  padding-bottom: 1rem;
-}
 .py-8 {
   padding-top: 2rem;
   padding-bottom: 2rem;
 }
+.py-\[14px\] {
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+.pt-2 {
+  padding-top: 0.5rem;
+}
 .text-center {
   text-align: center;
 }
-.text-2xl {
-  font-size: 1.5rem;
-  line-height: 2rem;
+.text-5xl {
+  font-size: 3rem;
+  line-height: 1;
 }
-.text-3xl {
-  font-size: 1.875rem;
-  line-height: 2.25rem;
+.text-\[16px\] {
+  font-size: 16px;
 }
-.text-base {
-  font-size: 1rem;
-  line-height: 1.5rem;
+.text-\[20px\] {
+  font-size: 20px;
 }
-.text-lg {
-  font-size: 1.125rem;
-  line-height: 1.75rem;
+.text-\[24px\] {
+  font-size: 24px;
 }
 .text-sm {
   font-size: 0.875rem;
   line-height: 1.25rem;
 }
-.text-xl {
-  font-size: 1.25rem;
-  line-height: 1.75rem;
-}
-.text-xs {
-  font-size: 0.75rem;
-  line-height: 1rem;
-}
 .font-bold {
   font-weight: 700;
 }
-.font-medium {
-  font-weight: 500;
+.font-extrabold {
+  font-weight: 800;
+}
+.font-normal {
+  font-weight: 400;
 }
 .font-semibold {
   font-weight: 600;
 }
-.uppercase {
-  text-transform: uppercase;
+.leading-\[15px\] {
+  line-height: 15px;
 }
-.tracking-\[0\.35em\] {
-  letter-spacing: 0.35em;
-}
-.tracking-tight {
-  letter-spacing: -0.025em;
-}
-.tracking-wide {
-  letter-spacing: 0.025em;
-}
-.text-red-600 {
+.text-\[\#3c3c3c\] {
   --tw-text-opacity: 1;
-  color: rgb(220 38 38 / var(--tw-text-opacity, 1));
+  color: rgb(60 60 60 / var(--tw-text-opacity, 1));
 }
-.text-slate-400 {
+.text-\[\#4b4b4b\] {
   --tw-text-opacity: 1;
-  color: rgb(148 163 184 / var(--tw-text-opacity, 1));
+  color: rgb(75 75 75 / var(--tw-text-opacity, 1));
 }
-.text-slate-500 {
-  --tw-text-opacity: 1;
-  color: rgb(100 116 139 / var(--tw-text-opacity, 1));
+.text-\[\#4b4b4b\]\/40 {
+  color: rgb(75 75 75 / 0.4);
 }
-.text-slate-600 {
+.text-\[\#c0c0c0\] {
   --tw-text-opacity: 1;
-  color: rgb(71 85 105 / var(--tw-text-opacity, 1));
+  color: rgb(192 192 192 / var(--tw-text-opacity, 1));
 }
-.text-slate-700 {
+.text-\[\#c8c8c8\] {
   --tw-text-opacity: 1;
-  color: rgb(51 65 85 / var(--tw-text-opacity, 1));
+  color: rgb(200 200 200 / var(--tw-text-opacity, 1));
 }
-.text-slate-800 {
+.text-\[\#f14561\] {
   --tw-text-opacity: 1;
-  color: rgb(30 41 59 / var(--tw-text-opacity, 1));
+  color: rgb(241 69 97 / var(--tw-text-opacity, 1));
 }
-.text-slate-900 {
+.text-\[\#ff648b\] {
   --tw-text-opacity: 1;
-  color: rgb(15 23 42 / var(--tw-text-opacity, 1));
+  color: rgb(255 100 139 / var(--tw-text-opacity, 1));
 }
 .text-white {
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
-.shadow {
-  --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
-  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);
+.shadow-\[0px_2px_0px_0px_\#e7e4e7\] {
+  --tw-shadow: 0px 2px 0px 0px #e7e4e7;
+  --tw-shadow-colored: 0px 2px 0px 0px var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
-.shadow-sm {
-  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+.shadow-\[0px_4px_0px_0px_\#ff648b\] {
+  --tw-shadow: 0px 4px 0px 0px #ff648b;
+  --tw-shadow-colored: 0px 4px 0px 0px var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
-.outline-none {
-  outline: 2px solid transparent;
-  outline-offset: 2px;
+.shadow-\[0px_4px_6px_0px_rgba\(0\2c 0\2c 0\2c 0\.05\)\] {
+  --tw-shadow: 0px 4px 6px 0px rgba(0,0,0,0.05);
+  --tw-shadow-colored: 0px 4px 6px 0px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.shadow-\[0px_6px_13px_0px_rgba\(0\2c 0\2c 0\2c 0\.1\)\] {
+  --tw-shadow: 0px 6px 13px 0px rgba(0,0,0,0.1);
+  --tw-shadow-colored: 0px 6px 13px 0px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.shadow-\[0px_6px_16px_rgba\(50\2c 30\2c 50\2c 0\.08\)\2c 0px_2px_6px_rgba\(50\2c 30\2c 50\2c 0\.04\)\] {
+  --tw-shadow: 0px 6px 16px rgba(50,30,50,0.08),0px 2px 6px rgba(50,30,50,0.04);
+  --tw-shadow-colored: 0px 6px 16px var(--tw-shadow-color), 0px 2px 6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.ring {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
 .transition {
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
+.transition-\[left\] {
+  transition-property: left;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.duration-\[400ms\] {
+  transition-duration: 400ms;
+}
+.ease-out {
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+}
 
-/* Simple, clean background and typography for readability */
+/* ─────────────────────────────────────────────
+   NUNITO — loaded via next/font/google (layout.tsx)
+   Applied as base font for the entire app.
+   All weights (400, 600, 700, 800) are available.
+───────────────────────────────────────────── */
 html,
 body {
-  --tw-bg-opacity: 1;
-  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1));
+  font-family: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+  min-height: 100vh;
   --tw-text-opacity: 1;
   color: rgb(15 23 42 / var(--tw-text-opacity, 1));
+  background: #faf7f2;
 }
 
-body {
-  min-height: 100vh;
+/* ─────────────────────────────────────────────
+   SCRAMBLE — used only for the Home screen title.
+   Place the font files in public/fonts/ to activate:
+     public/fonts/Scramble-Regular.woff2
+     public/fonts/Scramble-Regular.woff
+   Until then, the title falls back to system sans-serif.
+───────────────────────────────────────────── */
+@font-face {
+  font-family: "Scramble";
+  src:
+    url("/fonts/Scramble-Regular.woff2") format("woff2"),
+    url("/fonts/Scramble-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-.hover\:bg-blue-50:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(239 246 255 / var(--tw-bg-opacity, 1));
+.font-scramble {
+  font-family: "Scramble", ui-sans-serif, system-ui, sans-serif;
 }
 
-.hover\:bg-blue-700:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(29 78 216 / var(--tw-bg-opacity, 1));
+/* ─────────────────────────────────────────────
+   MICRO-INTERACTIONS
+───────────────────────────────────────────── */
+
+/* 1. Letter tile — playful pop on tap */
+@keyframes tile-pop {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+.animate-tile-pop {
+  animation: tile-pop 180ms ease-out;
 }
 
-.hover\:bg-green-700:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(21 128 61 / var(--tw-bg-opacity, 1));
+/* 2. Answer slot — soft pink glow when a letter lands */
+@keyframes slot-fill {
+  0%   { box-shadow: 0px 4px 6px 0px rgba(0,0,0,0.05); }
+  40%  { box-shadow: 0 0 0 4px rgba(255, 100, 139, 0.3), 0px 4px 6px 0px rgba(0,0,0,0.05);
+         background-color: #fce7f3; }
+  100% { box-shadow: 0px 4px 6px 0px rgba(0,0,0,0.05);
+         background-color: white; }
+}
+.animate-slot-fill {
+  animation: slot-fill 400ms ease-out;
 }
 
-.hover\:bg-purple-700:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(126 34 206 / var(--tw-bg-opacity, 1));
+/* 3. Wrong answer — horizontal wiggle on the slots area */
+@keyframes wrong-shake {
+  0%, 100% { transform: translateX(0); }
+  15%      { transform: translateX(-6px); }
+  30%      { transform: translateX(6px); }
+  45%      { transform: translateX(-5px); }
+  60%      { transform: translateX(5px); }
+  75%      { transform: translateX(-3px); }
+  90%      { transform: translateX(3px); }
+}
+.animate-wrong-shake {
+  animation: wrong-shake 450ms ease-in-out;
 }
 
-.hover\:bg-red-700:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(185 28 28 / var(--tw-bg-opacity, 1));
+/* 4. Letter lands into slot — drops in from below with fade */
+@keyframes letter-land {
+  0%   { transform: translateY(14px) scale(0.7); opacity: 0; }
+  60%  { transform: translateY(-2px) scale(1.05); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+.animate-letter-land {
+  animation: letter-land 220ms ease-out;
 }
 
-.hover\:bg-slate-100:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1));
+/* 5. Next-word transition — fade + slide wrapper */
+.game-content-enter {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 160ms ease-out, transform 160ms ease-out;
+}
+.game-content-exit {
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 140ms ease-in, transform 140ms ease-in;
 }
 
-.hover\:bg-slate-300:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(203 213 225 / var(--tw-bg-opacity, 1));
+/* 6. Correct answer — card does a tiny happy pulse */
+@keyframes card-celebrate {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+.animate-card-celebrate {
+  animation: card-celebrate 350ms ease-out;
 }
 
-.focus\:border-blue-500:focus {
+/* 7. Correct answer — clue image does a playful bounce */
+@keyframes clue-bounce {
+  0%   { transform: translateY(0); }
+  30%  { transform: translateY(-6px); }
+  50%  { transform: translateY(0); }
+  70%  { transform: translateY(-3px); }
+  100% { transform: translateY(0); }
+}
+.animate-clue-bounce {
+  animation: clue-bounce 400ms ease-out;
+}
+
+/* 8. Completion screen — fade + rise entrance */
+@keyframes completion-enter {
+  0%   { opacity: 0; transform: translateY(20px) scale(0.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.animate-completion-enter {
+  animation: completion-enter 400ms ease-out both;
+}
+
+/* 9. Completion heading — gentle bounce emphasis */
+@keyframes heading-bounce {
+  0%   { transform: scale(0.8); opacity: 0; }
+  50%  { transform: scale(1.06); opacity: 1; }
+  75%  { transform: scale(0.97); }
+  100% { transform: scale(1); }
+}
+.animate-heading-bounce {
+  animation: heading-bounce 500ms ease-out 200ms both;
+}
+
+/* 10. Correct feedback — tiny rewarding pop */
+@keyframes feedback-pop {
+  0%   { transform: scale(0.92); opacity: 0; }
+  55%  { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.animate-feedback-pop {
+  animation: feedback-pop 240ms ease-out;
+}
+
+/* 11. Next button — soft continuous glow pulse until clicked */
+@keyframes next-glow-pulse {
+  0%   { box-shadow: 0px 2px 0px 0px #e7e4e7, 0 0 0 0 rgba(255, 100, 139, 0); }
+  50%  { box-shadow: 0px 2px 0px 0px #e7e4e7, 0 0 0 7px rgba(255, 100, 139, 0.14); }
+  100% { box-shadow: 0px 2px 0px 0px #e7e4e7, 0 0 0 0 rgba(255, 100, 139, 0); }
+}
+.animate-next-glow-pulse {
+  animation: next-glow-pulse 1.2s ease-in-out infinite;
+}
+
+/* 12a. Progress star — gentle breathing glow (continuous) */
+@keyframes star-breathe {
+  0%   { transform: translateX(-50%) translateY(-50%) scale(1);
+         filter: drop-shadow(0 0 3px rgba(255,100,139,0.4)); }
+  50%  { transform: translateX(-50%) translateY(-50%) scale(1.08);
+         filter: drop-shadow(0 0 6px rgba(255,100,139,0.55)); }
+  100% { transform: translateX(-50%) translateY(-50%) scale(1);
+         filter: drop-shadow(0 0 3px rgba(255,100,139,0.4)); }
+}
+.animate-star-breathe {
+  animation: star-breathe 2.4s ease-in-out infinite;
+}
+
+/* 12b. Progress star — bounce on arrival (overrides breathe briefly) */
+@keyframes star-arrive {
+  0%   { transform: translateX(-50%) translateY(-50%) scale(1);
+         filter: drop-shadow(0 0 3px rgba(255,100,139,0.4)); }
+  35%  { transform: translateX(-50%) translateY(-50%) scale(1.4);
+         filter: drop-shadow(0 0 10px rgba(255,100,139,0.7)); }
+  60%  { transform: translateX(-50%) translateY(-50%) scale(1);
+         filter: drop-shadow(0 0 4px rgba(255,100,139,0.45)); }
+  80%  { transform: translateX(-50%) translateY(-50%) scale(1.12);
+         filter: drop-shadow(0 0 6px rgba(255,100,139,0.55)); }
+  100% { transform: translateX(-50%) translateY(-50%) scale(1);
+         filter: drop-shadow(0 0 3px rgba(255,100,139,0.4)); }
+}
+.animate-star-arrive {
+  animation: star-arrive 450ms ease-out;
+}
+
+/* 10. Mascot — gentle idle float on Home screen */
+@keyframes mascot-float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-3px); }
+  100% { transform: translateY(0); }
+}
+.animate-mascot-float {
+  animation: mascot-float 3.5s ease-in-out infinite;
+}
+
+/* 11. Mascot — playful pop when Start is pressed */
+@keyframes mascot-start-pop {
+  0%   { transform: translateY(0) scale(1); }
+  35%  { transform: translateY(-10px) scale(1.08); }
+  100% { transform: translateY(0) scale(1); }
+}
+.animate-mascot-start-pop {
+  animation: mascot-start-pop 300ms ease-out;
+}
+
+/* 12. Screen transitions — magical start */
+@keyframes screen-exit {
+  0%   { opacity: 1; transform: scale(1) translateY(0); }
+  100% { opacity: 0; transform: scale(0.96) translateY(-10px); }
+}
+.animate-screen-exit {
+  animation: screen-exit 340ms ease-in forwards;
+}
+
+@keyframes screen-enter {
+  0%   { opacity: 0; transform: scale(0.96) translateY(14px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+.animate-screen-enter {
+  animation: screen-enter 380ms ease-out;
+}
+
+/* ─────────────────────────────────────────────
+   BACKGROUND — organic blobs + grain texture
+   Palette: dusty pink, soft lavender, warm beige.
+───────────────────────────────────────────── */
+
+/* Grain overlay — very subtle texture to avoid flatness */
+.bg-grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.3;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 256px 256px;
+}
+
+/* Each blob is a fixed-position SVG container */
+.bg-blob {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Slow organic drift animations — each blob gets a unique one */
+@keyframes blob-drift-1 {
+  0%   { transform: translate(0, 0) scale(1); }
+  33%  { transform: translate(12px, -8px) scale(1.02); }
+  66%  { transform: translate(-8px, 5px) scale(0.98); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+@keyframes blob-drift-2 {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  50%  { transform: translate(-15px, 10px) rotate(2deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+@keyframes blob-drift-3 {
+  0%   { transform: translate(0, 0) scale(1); }
+  40%  { transform: translate(10px, 8px) scale(1.03); }
+  70%  { transform: translate(-5px, -5px) scale(0.97); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+@keyframes blob-drift-4 {
+  0%   { transform: translate(0, 0); }
+  50%  { transform: translate(8px, -6px); }
+  100% { transform: translate(0, 0); }
+}
+
+.blob-1 { animation: blob-drift-1 20s ease-in-out infinite; }
+.blob-2 { animation: blob-drift-2 16s ease-in-out infinite; }
+.blob-3 { animation: blob-drift-3 18s ease-in-out infinite; }
+.blob-4 { animation: blob-drift-4 14s ease-in-out infinite; }
+
+/* Decorative line/accent elements — same fixed positioning as blobs */
+.bg-accent {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Very slow drift for line accents — barely perceptible */
+@keyframes accent-drift-1 {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  50%  { transform: translate(5px, -4px) rotate(1.5deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+@keyframes accent-drift-2 {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  50%  { transform: translate(-4px, 6px) rotate(-1deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+@keyframes accent-drift-3 {
+  0%   { transform: translate(0, 0); }
+  50%  { transform: translate(3px, 3px); }
+  100% { transform: translate(0, 0); }
+}
+
+.accent-1 { animation: accent-drift-1 22s ease-in-out infinite; }
+.accent-2 { animation: accent-drift-2 18s ease-in-out infinite; }
+.accent-3 { animation: accent-drift-3 24s ease-in-out infinite; }
+.hover\:border-\[\#ff648b\]:hover {
   --tw-border-opacity: 1;
-  border-color: rgb(59 130 246 / var(--tw-border-opacity, 1));
+  border-color: rgb(255 100 139 / var(--tw-border-opacity, 1));
 }
-
-.focus\:ring-1:focus {
-  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
-  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
-  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+.hover\:bg-\[\#ff648b\]:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 100 139 / var(--tw-bg-opacity, 1));
 }
-
-.focus\:ring-2:focus {
-  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
-  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
-  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+.hover\:bg-pink-50:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(253 242 248 / var(--tw-bg-opacity, 1));
 }
-
-.focus\:ring-blue-200:focus {
-  --tw-ring-opacity: 1;
-  --tw-ring-color: rgb(191 219 254 / var(--tw-ring-opacity, 1));
+.hover\:text-\[\#4b4b4b\]\/80:hover {
+  color: rgb(75 75 75 / 0.8);
 }
-
-.focus\:ring-blue-300:focus {
-  --tw-ring-opacity: 1;
-  --tw-ring-color: rgb(147 197 253 / var(--tw-ring-opacity, 1));
-}
-
-@media (min-width: 768px) {
-
-  .md\:flex-row {
-    flex-direction: row;
-  }
-
-  .md\:items-center {
-    align-items: center;
-  }
-
-  .md\:justify-between {
-    justify-content: space-between;
-  }
-
-  .md\:gap-3 {
-    gap: 0.75rem;
-  }
-
-  .md\:p-6 {
-    padding: 1.5rem;
-  }
-}
-
 

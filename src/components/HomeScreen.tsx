@@ -1,46 +1,77 @@
 "use client";
 
+import { useState } from "react";
+
 type HomeScreenProps = {
-  // Called when the user wants to start the play flow.
   onStartPlaying: () => void;
-  // Called when the user wants to go to Parent Mode.
-  onParentMode: () => void;
 };
 
-// Simple home screen that acts as the main entry point
-// for both children (Start Playing) and parents (Parent Mode).
-export function HomeScreen({
-  onStartPlaying,
-  onParentMode
-}: HomeScreenProps) {
-  return (
-    <section className="flex flex-col items-center gap-4 rounded-2xl bg-white p-8 text-center shadow">
-      <div>
-        <h1 className="text-3xl font-bold tracking-tight text-slate-900">
-          Word Smash
-        </h1>
-        <p className="mt-2 text-sm text-slate-600">
-          A tiny word-learning game for young children and parents.
-        </p>
-      </div>
+export function HomeScreen({ onStartPlaying }: HomeScreenProps) {
+  const [starting, setStarting] = useState(false);
 
-      <div className="mt-2 flex flex-col gap-3">
+  const handleStart = () => {
+    if (starting) return;
+    setStarting(true);
+    onStartPlaying();
+  };
+
+  return (
+    <section
+      className="relative mx-auto flex w-full max-w-[704px] items-center justify-center overflow-hidden p-6"
+      style={{
+        minHeight: "541px",
+        borderRadius: "20px",
+        background: "linear-gradient(180deg, #ffffff 0%, #faf8f8 100%)",
+        border: "1px solid rgba(0,0,0,0.04)",
+        boxShadow: "0px 20px 40px rgba(0,0,0,0.07), 0px 8px 16px rgba(0,0,0,0.04)"
+      }}
+    >
+      {/* Top highlight */}
+      <div
+        className="pointer-events-none absolute inset-x-0 top-0 h-[120px]"
+        style={{ background: "linear-gradient(180deg, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0) 100%)" }}
+        aria-hidden="true"
+      />
+
+      <div className="relative z-[1] flex w-full max-w-[513px] flex-col items-center justify-between" style={{ height: "381px" }}>
+
+        {/* Top group: Mascot + Title */}
+        <div className="flex flex-col items-center" style={{ gap: "48px" }}>
+
+          {/* Mascot — floats idle, pops on start */}
+          <img
+            src="/images/mascot.png"
+            alt="Word Smash mascot"
+            className={`h-[126px] w-auto object-contain ${starting ? "animate-mascot-start-pop" : "animate-mascot-float"}`}
+            draggable={false}
+          />
+
+          {/* Title */}
+          <h1
+            className="font-scramble text-center font-normal text-[#f14561]"
+            style={{
+              fontSize: "36px",
+              letterSpacing: "-0.5px",
+              lineHeight: "19px"
+            }}
+          >
+            word smash
+          </h1>
+        </div>
+
+        {/* CTA button — width matched to title */}
         <button
           type="button"
-          onClick={onStartPlaying}
-          className="rounded-xl bg-blue-600 px-8 py-3 text-lg font-semibold text-white shadow hover:bg-blue-700"
+          onClick={(e) => {
+            e.preventDefault();
+            handleStart();
+          }}
+          className="flex h-[46px] w-[280px] cursor-pointer touch-manipulation items-center justify-center rounded-xl border border-[#ff7dd2] bg-[#ff7dd2] text-[16px] font-extrabold text-white shadow-[0px_4px_0px_0px_#ff648b] transition hover:bg-[#ff648b]"
         >
-          Start Playing
+          Let&#39;s Play, Amreen!
         </button>
-        <button
-          type="button"
-          onClick={onParentMode}
-          className="rounded-xl border border-slate-300 px-8 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-100"
-        >
-          Parent Mode
-        </button>
+
       </div>
     </section>
   );
 }
-

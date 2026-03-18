@@ -1,36 +1,38 @@
 "use client";
 
 type AnswerSlotsProps = {
-  // The length of the target word.
   length: number;
-  // The letters the child has currently selected, in order.
   selectedLetters: string[];
+  lastFilledIndex: number;
 };
 
-// Visual row of answer slots.
-// Example for length 3:
-// _  _  _
-// When letters are selected, each slot shows the letter instead of an underscore.
-export function AnswerSlots({ length, selectedLetters }: AnswerSlotsProps) {
-  // Build an array with `length` items so we can render a box for each position.
+export function AnswerSlots({ length, selectedLetters, lastFilledIndex }: AnswerSlotsProps) {
   const slots = Array.from({ length }, (_, index) => {
     const letter = selectedLetters[index] ?? "";
     const isFilled = letter !== "";
+    const justFilled = index === lastFilledIndex;
 
     return (
       <div
         key={index}
-        className="flex h-12 w-12 items-center justify-center rounded-xl border-2 border-dashed border-slate-300 bg-white text-2xl font-bold tracking-wide"
+        className={`flex size-[52px] items-center justify-center rounded-lg border-2 border-dashed border-[#4b4b4b] bg-white text-[20px] font-extrabold text-[#3c3c3c] shadow-[0px_4px_6px_0px_rgba(0,0,0,0.05)] ${
+          justFilled ? "animate-slot-fill" : ""
+        }`}
       >
-        {isFilled ? letter : "‾"}
+        {isFilled ? (
+          <span className={justFilled ? "animate-letter-land inline-block" : ""}>
+            {letter}
+          </span>
+        ) : (
+          "_"
+        )}
       </div>
     );
   });
 
   return (
-    <div className="flex justify-center gap-3 py-4">
+    <div className="flex justify-center gap-[17px]">
       {slots}
     </div>
   );
 }
-

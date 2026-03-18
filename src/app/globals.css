@@ -2,13 +2,308 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Simple, clean background and typography for readability */
+/* ─────────────────────────────────────────────
+   NUNITO — loaded via next/font/google (layout.tsx)
+   Applied as base font for the entire app.
+   All weights (400, 600, 700, 800) are available.
+───────────────────────────────────────────── */
 html,
 body {
-  @apply bg-slate-100 text-slate-900;
+  font-family: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+  @apply min-h-screen text-slate-900;
+  background: #faf7f2;
 }
 
-body {
-  @apply min-h-screen;
+/* ─────────────────────────────────────────────
+   SCRAMBLE — used only for the Home screen title.
+   Place the font files in public/fonts/ to activate:
+     public/fonts/Scramble-Regular.woff2
+     public/fonts/Scramble-Regular.woff
+   Until then, the title falls back to system sans-serif.
+───────────────────────────────────────────── */
+@font-face {
+  font-family: "Scramble";
+  src:
+    url("/fonts/Scramble-Regular.woff2") format("woff2"),
+    url("/fonts/Scramble-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
+.font-scramble {
+  font-family: "Scramble", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ─────────────────────────────────────────────
+   MICRO-INTERACTIONS
+───────────────────────────────────────────── */
+
+/* 1. Letter tile — playful pop on tap */
+@keyframes tile-pop {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+.animate-tile-pop {
+  animation: tile-pop 180ms ease-out;
+}
+
+/* 2. Answer slot — soft pink glow when a letter lands */
+@keyframes slot-fill {
+  0%   { box-shadow: 0px 4px 6px 0px rgba(0,0,0,0.05); }
+  40%  { box-shadow: 0 0 0 4px rgba(255, 100, 139, 0.3), 0px 4px 6px 0px rgba(0,0,0,0.05);
+         background-color: #fce7f3; }
+  100% { box-shadow: 0px 4px 6px 0px rgba(0,0,0,0.05);
+         background-color: white; }
+}
+.animate-slot-fill {
+  animation: slot-fill 400ms ease-out;
+}
+
+/* 3. Wrong answer — horizontal wiggle on the slots area */
+@keyframes wrong-shake {
+  0%, 100% { transform: translateX(0); }
+  15%      { transform: translateX(-6px); }
+  30%      { transform: translateX(6px); }
+  45%      { transform: translateX(-5px); }
+  60%      { transform: translateX(5px); }
+  75%      { transform: translateX(-3px); }
+  90%      { transform: translateX(3px); }
+}
+.animate-wrong-shake {
+  animation: wrong-shake 450ms ease-in-out;
+}
+
+/* 4. Letter lands into slot — drops in from below with fade */
+@keyframes letter-land {
+  0%   { transform: translateY(14px) scale(0.7); opacity: 0; }
+  60%  { transform: translateY(-2px) scale(1.05); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+.animate-letter-land {
+  animation: letter-land 220ms ease-out;
+}
+
+/* 5. Next-word transition — fade + slide wrapper */
+.game-content-enter {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 160ms ease-out, transform 160ms ease-out;
+}
+.game-content-exit {
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 140ms ease-in, transform 140ms ease-in;
+}
+
+/* 6. Correct answer — card does a tiny happy pulse */
+@keyframes card-celebrate {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+.animate-card-celebrate {
+  animation: card-celebrate 350ms ease-out;
+}
+
+/* 7. Correct answer — clue image does a playful bounce */
+@keyframes clue-bounce {
+  0%   { transform: translateY(0); }
+  30%  { transform: translateY(-6px); }
+  50%  { transform: translateY(0); }
+  70%  { transform: translateY(-3px); }
+  100% { transform: translateY(0); }
+}
+.animate-clue-bounce {
+  animation: clue-bounce 400ms ease-out;
+}
+
+/* 8. Completion screen — fade + rise entrance */
+@keyframes completion-enter {
+  0%   { opacity: 0; transform: translateY(20px) scale(0.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.animate-completion-enter {
+  animation: completion-enter 400ms ease-out both;
+}
+
+/* 9. Completion heading — gentle bounce emphasis */
+@keyframes heading-bounce {
+  0%   { transform: scale(0.8); opacity: 0; }
+  50%  { transform: scale(1.06); opacity: 1; }
+  75%  { transform: scale(0.97); }
+  100% { transform: scale(1); }
+}
+.animate-heading-bounce {
+  animation: heading-bounce 500ms ease-out 200ms both;
+}
+
+/* 10. Correct feedback — tiny rewarding pop */
+@keyframes feedback-pop {
+  0%   { transform: scale(0.92); opacity: 0; }
+  55%  { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.animate-feedback-pop {
+  animation: feedback-pop 240ms ease-out;
+}
+
+/* 11. Next button — soft continuous glow pulse until clicked */
+@keyframes next-glow-pulse {
+  0%   { box-shadow: 0px 2px 0px 0px #e7e4e7, 0 0 0 0 rgba(255, 100, 139, 0); }
+  50%  { box-shadow: 0px 2px 0px 0px #e7e4e7, 0 0 0 7px rgba(255, 100, 139, 0.14); }
+  100% { box-shadow: 0px 2px 0px 0px #e7e4e7, 0 0 0 0 rgba(255, 100, 139, 0); }
+}
+.animate-next-glow-pulse {
+  animation: next-glow-pulse 1.2s ease-in-out infinite;
+}
+
+/* 12a. Progress star — gentle breathing glow (continuous) */
+@keyframes star-breathe {
+  0%   { transform: translateX(-50%) translateY(-50%) scale(1);
+         filter: drop-shadow(0 0 3px rgba(255,100,139,0.4)); }
+  50%  { transform: translateX(-50%) translateY(-50%) scale(1.08);
+         filter: drop-shadow(0 0 6px rgba(255,100,139,0.55)); }
+  100% { transform: translateX(-50%) translateY(-50%) scale(1);
+         filter: drop-shadow(0 0 3px rgba(255,100,139,0.4)); }
+}
+.animate-star-breathe {
+  animation: star-breathe 2.4s ease-in-out infinite;
+}
+
+/* 12b. Progress star — bounce on arrival (overrides breathe briefly) */
+@keyframes star-arrive {
+  0%   { transform: translateX(-50%) translateY(-50%) scale(1);
+         filter: drop-shadow(0 0 3px rgba(255,100,139,0.4)); }
+  35%  { transform: translateX(-50%) translateY(-50%) scale(1.4);
+         filter: drop-shadow(0 0 10px rgba(255,100,139,0.7)); }
+  60%  { transform: translateX(-50%) translateY(-50%) scale(1);
+         filter: drop-shadow(0 0 4px rgba(255,100,139,0.45)); }
+  80%  { transform: translateX(-50%) translateY(-50%) scale(1.12);
+         filter: drop-shadow(0 0 6px rgba(255,100,139,0.55)); }
+  100% { transform: translateX(-50%) translateY(-50%) scale(1);
+         filter: drop-shadow(0 0 3px rgba(255,100,139,0.4)); }
+}
+.animate-star-arrive {
+  animation: star-arrive 450ms ease-out;
+}
+
+/* 10. Mascot — gentle idle float on Home screen */
+@keyframes mascot-float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-3px); }
+  100% { transform: translateY(0); }
+}
+.animate-mascot-float {
+  animation: mascot-float 3.5s ease-in-out infinite;
+}
+
+/* 11. Mascot — playful pop when Start is pressed */
+@keyframes mascot-start-pop {
+  0%   { transform: translateY(0) scale(1); }
+  35%  { transform: translateY(-10px) scale(1.08); }
+  100% { transform: translateY(0) scale(1); }
+}
+.animate-mascot-start-pop {
+  animation: mascot-start-pop 300ms ease-out;
+}
+
+/* 12. Screen transitions — magical start */
+@keyframes screen-exit {
+  0%   { opacity: 1; transform: scale(1) translateY(0); }
+  100% { opacity: 0; transform: scale(0.96) translateY(-10px); }
+}
+.animate-screen-exit {
+  animation: screen-exit 340ms ease-in forwards;
+}
+
+@keyframes screen-enter {
+  0%   { opacity: 0; transform: scale(0.96) translateY(14px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+.animate-screen-enter {
+  animation: screen-enter 380ms ease-out;
+}
+
+/* ─────────────────────────────────────────────
+   BACKGROUND — organic blobs + grain texture
+   Palette: dusty pink, soft lavender, warm beige.
+───────────────────────────────────────────── */
+
+/* Grain overlay — very subtle texture to avoid flatness */
+.bg-grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.3;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 256px 256px;
+}
+
+/* Each blob is a fixed-position SVG container */
+.bg-blob {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Slow organic drift animations — each blob gets a unique one */
+@keyframes blob-drift-1 {
+  0%   { transform: translate(0, 0) scale(1); }
+  33%  { transform: translate(12px, -8px) scale(1.02); }
+  66%  { transform: translate(-8px, 5px) scale(0.98); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+@keyframes blob-drift-2 {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  50%  { transform: translate(-15px, 10px) rotate(2deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+@keyframes blob-drift-3 {
+  0%   { transform: translate(0, 0) scale(1); }
+  40%  { transform: translate(10px, 8px) scale(1.03); }
+  70%  { transform: translate(-5px, -5px) scale(0.97); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+@keyframes blob-drift-4 {
+  0%   { transform: translate(0, 0); }
+  50%  { transform: translate(8px, -6px); }
+  100% { transform: translate(0, 0); }
+}
+
+.blob-1 { animation: blob-drift-1 20s ease-in-out infinite; }
+.blob-2 { animation: blob-drift-2 16s ease-in-out infinite; }
+.blob-3 { animation: blob-drift-3 18s ease-in-out infinite; }
+.blob-4 { animation: blob-drift-4 14s ease-in-out infinite; }
+
+/* Decorative line/accent elements — same fixed positioning as blobs */
+.bg-accent {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Very slow drift for line accents — barely perceptible */
+@keyframes accent-drift-1 {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  50%  { transform: translate(5px, -4px) rotate(1.5deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+@keyframes accent-drift-2 {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  50%  { transform: translate(-4px, 6px) rotate(-1deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+@keyframes accent-drift-3 {
+  0%   { transform: translate(0, 0); }
+  50%  { transform: translate(3px, 3px); }
+  100% { transform: translate(0, 0); }
+}
+
+.accent-1 { animation: accent-drift-1 22s ease-in-out infinite; }
+.accent-2 { animation: accent-drift-2 18s ease-in-out infinite; }
+.accent-3 { animation: accent-drift-3 24s ease-in-out infinite; }

@@ -1,30 +1,39 @@
 "use client";
 
+import { useState } from "react";
+
 type LetterTileProps = {
-  // The letter shown on this tile
   letter: string;
-  // Whether this tile is currently disabled (already used)
   disabled: boolean;
-  // Called when the tile is clicked
   onClick: () => void;
 };
 
-// A single clickable letter tile at the bottom of the game view.
-// It is a simple button with big text so it is easy for children to tap.
+// A single clickable letter tile — 46 × 46 px per Figma spec.
+// Plays a quick "pop" scale animation when tapped.
 export function LetterTile({ letter, disabled, onClick }: LetterTileProps) {
+  const [popping, setPopping] = useState(false);
+
+  const handleClick = () => {
+    if (disabled) return;
+    setPopping(true);
+    onClick();
+  };
+
   return (
     <button
       type="button"
-      onClick={onClick}
+      onClick={handleClick}
+      onAnimationEnd={() => setPopping(false)}
       disabled={disabled}
-      className={`flex h-12 w-12 items-center justify-center rounded-xl border text-xl font-bold shadow-sm transition ${
+      className={`flex size-[46px] items-center justify-center rounded-lg border-2 text-[20px] font-extrabold shadow-[0px_4px_6px_0px_rgba(0,0,0,0.05)] transition ${
+        popping ? "animate-tile-pop" : ""
+      } ${
         disabled
-          ? "cursor-not-allowed border-slate-200 bg-slate-100 text-slate-400"
-          : "cursor-pointer border-blue-300 bg-white text-slate-900 hover:bg-blue-50"
+          ? "cursor-not-allowed border-[#ebebeb] bg-white text-[#c8c8c8]"
+          : "cursor-pointer border-[#ebebeb] bg-white text-[#3c3c3c] hover:border-[#ff648b] hover:bg-pink-50"
       }`}
     >
       {letter}
     </button>
   );
 }
-
