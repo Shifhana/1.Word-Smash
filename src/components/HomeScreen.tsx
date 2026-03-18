@@ -66,7 +66,7 @@ export function HomeScreen({ onStartPlaying }: HomeScreenProps) {
             e.preventDefault();
             handleStart();
           }}
-          className="flex h-[46px] w-[280px] cursor-pointer touch-manipulation items-center justify-center rounded-xl border border-[#ff7dd2] bg-[#ff7dd2] text-[16px] font-extrabold text-white shadow-[0px_4px_0px_0px_#ff648b] transition hover:bg-[#ff648b]"
+          className="flex h-[46px] w-[280px] cursor-pointer touch-manipulation items-center justify-center rounded-xl border border-[#ff7dd2] bg-[#ff7dd2] text-[16px] font-extrabold text-white shadow-[0px_4px_0px_0px_#ff648b] transition-all hover:bg-[#ff648b] active:translate-y-[2px] active:shadow-[0px_2px_0px_0px_#ff648b]"
         >
           Let&#39;s Play, Amreen!
         </button>

@@ -43,29 +43,32 @@ export function CompletionCard({
         🏆
       </div>
 
+      {/* Personalized celebration */}
+      <p className="animate-heading-bounce text-[16px] font-semibold text-[#9b8e9b]" style={{ animationDelay: "100ms" }}>
+        Amazing, Amreen! 🌟
+      </p>
+
       <h2 className="animate-heading-bounce text-[24px] font-extrabold text-[#3c3c3c]">
-        Great job Amreen! 🎉
+        Great job! 🎉
       </h2>
 
-      <p className="text-[16px] font-bold text-[#4b4b4b]">
-        Correct answers:{" "}
-        <span className="font-extrabold text-[#ff648b]">
-          {correctCount} / {totalWords}
-        </span>
+      {/* Result summary */}
+      <p className="text-[15px] font-bold text-[#7a7a7a]">
+        {correctCount}/{totalWords} words correct!
       </p>
 
       <div className="flex flex-wrap justify-center gap-3 pt-2">
         <button
           type="button"
           onClick={onPlayAgain}
-          className="flex h-[46px] items-center justify-center rounded-xl border border-[#ff7dd2] bg-[#ff7dd2] px-8 text-[16px] font-extrabold text-white shadow-[0px_4px_0px_0px_#ff648b] hover:bg-[#ff648b]"
+          className="flex h-[46px] items-center justify-center rounded-xl border border-[#ff7dd2] bg-[#ff7dd2] px-8 text-[16px] font-extrabold text-white shadow-[0px_4px_0px_0px_#ff648b] transition-all hover:bg-[#ff648b] active:translate-y-[2px] active:shadow-[0px_2px_0px_0px_#ff648b]"
         >
           Play Again
         </button>
         <button
           type="button"
           onClick={onBackHome}
-          className="flex h-[46px] items-center justify-center rounded-xl border-2 border-[#e9e7e8] bg-[#fffdfe] px-8 text-[16px] font-extrabold text-[#ff648b] shadow-[0px_2px_0px_0px_#e7e4e7] hover:bg-pink-50"
+          className="flex h-[46px] items-center justify-center rounded-xl border-2 border-[#e9e7e8] bg-[#fffdfe] px-8 text-[16px] font-extrabold text-[#ff648b] shadow-[0px_2px_0px_0px_#e7e4e7] transition-all hover:bg-pink-50 active:translate-y-[1px] active:shadow-none"
         >
           Home
         </button>

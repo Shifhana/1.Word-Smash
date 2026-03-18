@@ -318,6 +318,7 @@ export function GameScreen({
               length={currentWord.word.length}
               selectedLetters={selectedLetters}
               lastFilledIndex={lastFilledIndex}
+              celebrating={correctCelebrate}
             />
           </div>
 
@@ -339,11 +340,13 @@ export function GameScreen({
       <div className="flex w-full flex-col items-center gap-4">
 
         {/* Feedback message */}
-        <div className="min-h-5 text-center">
+        <div className="min-h-6 text-center">
           {feedbackMessage && (
             <p
-              className={`text-sm font-semibold text-[#4b4b4b] ${
-                isCurrentWordCorrect ? "animate-feedback-pop" : ""
+              className={`font-bold ${
+                isCurrentWordCorrect
+                  ? "animate-feedback-pop text-[16px] text-[#ff648b]"
+                  : "text-sm text-[#4b4b4b]"
               }`}
             >
               {feedbackMessage}
